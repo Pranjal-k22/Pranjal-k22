@@ -1,14 +1,14 @@
 {
   "username": "Pranjal-k22",
-  "generated_at": "2026-11-28T19:31:45Z",
+  "generated_at": "2026-11-29T05:32:00Z",
   "range": {
-    "start": "2025-11-23",
-    "end": "2026-11-28"
+    "start": "2025-11-30",
+    "end": "2026-11-29"
   },
   "public_repos": 35,
-  "total_contributions": 1426,
-  "active_days": 127,
-  "avg_per_active_day": 11.2,
+  "total_contributions": 1414,
+  "active_days": 125,
+  "avg_per_active_day": 11.3,
   "current_streak": {
     "length": 6,
     "start": "2026-11-23",
@@ -26,7 +26,7 @@
   "monthly": [
     {
       "month": "2025-11",
-      "total": 13
+      "total": 0
     },
     {
       "month": "2025-12",
@@ -74,45 +74,10 @@
     },
     {
       "month": "2026-11",
-      "total": 150
+      "total": 151
     }
   ],
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 8,
-      "level": 1
-    },
-    {
-      "date": "2025-11-24",
-      "count": 5,
-      "level": 1
-    },
-    {
-      "date": "2025-11-25",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-26",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-27",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-28",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-29",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-11-30",
       "count": 0,
@@ -1930,8 +1895,13 @@
     },
     {
       "date": "2026-11-28",
-      "count": 1,
+      "count": 2,
       "level": 1
+    },
+    {
+      "date": "2026-11-29",
+      "count": 0,
+      "level": 0
     }
   ]
 }
